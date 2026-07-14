@@ -56,6 +56,3 @@ Consulta ejecutada en SQL Server Management Studio, mostrando los pedidos guarda
 
 [Ver video demostrativo](https://drive.google.com/file/d/14i8iS_dLzzBjVZOJeDOOQg09fLo5bEXJ/view?usp=drivesdk)
 
-## Estado final del proyecto
-
-El proyecto está terminado y funcional: las cuatro operaciones CRUD (insertar, consultar, actualizar, eliminar) fueron probadas contra la base de datos real y quedaron registradas en las capturas de pantalla de este documento. No quedan funcionalidades pendientes por implementar.
